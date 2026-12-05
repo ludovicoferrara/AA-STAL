@@ -23,7 +23,7 @@ The repository is organized into three main directories:
         *   `person_object_association.ipynb`: Associates tracked objects with people from the detection JSON files; it does not rerun detection or tracking.
         *   `action_labeling.ipynb`: Runs the Qwen3-VL action recognition inference.
         *   `ava_formatting_and_training.ipynb`: Formats the final annotations into the AVA structure and contains the commands to launch the YOWOv2 training and evaluation.
-        *   `process_mining_formatting.ipynb`: Adapts the pipeline output into event logs for process mining tasks.
+        *   `process_mining.ipynb`: Adapts the pipeline output into event logs for process mining and performs model discovery.
 *   **`evaluation/`**: Contains scripts to evaluate the direct results and metrics (e.g., IoU, F1-score) of the auto-annotation pipeline against a ground-truth dataset.
 *   **`YOWOv2_finetuning/YOWOv2/`**: Contains the YOWOv2 repository, modified specifically to support this fine-tuning use case and single-actor dataset constraints. Functions from this directory are called via the `ava_formatting_and_training.ipynb` notebook.
 
